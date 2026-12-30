@@ -49,7 +49,7 @@ I'm a developer and UX enthusiast based in the **European Union**. I build lean,
 ---
 
 ### 📫 Find me online
-- **Website:** [link.philwornath.com](https://link.philwornath.com)
+- **Website:** [byphil.eu](https://byphil.eu)
 - **Mastodon:** [@phw@mastodon.online](https://mastodon.online/@phw)
 
 ---
